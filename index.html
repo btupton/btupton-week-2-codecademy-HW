@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brian's Portfolio Project</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ===== HEADER / NAVBAR ===== -->
+<header>
+  <nav class="navbar">
+    <h1 class="logo">My Portfolio</h1>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+
+    <!-- ===== SECTIONS ===== -->
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="https://scontent.ftij2-1.fna.fbcdn.net/v/t39.30808-6/471439854_10235794042809381_7320763835018748048_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=vLaZ0tONuzYQ7kNvwFIeO-f&_nc_oc=AdlQwEyGEhnEQN8IofyTroX1Qmuo4Ch_Rna4Bj-iRdkgNcmy0F2KHkAX6Z6jfinS53k&_nc_zt=23&_nc_ht=scontent.ftij2-1.fna&_nc_gid=aSVT00QeiGrElkgO0KScgg&oh=00_AfdOGk0hIDMzilWPm_xYIldwbafmZivXSJzLGLD-_uMBVA&oe=69033158" alt="Brian Upton">
+        <p>Hi, my name is Brian and I am new to software development. I'm an eager learner and am looking to make a career change upon completion of this course.
+        </p>
+    </section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects-container">
+<article class="project">
+  <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aHRtbHxlbnwwfHwwfHx8Mg%3D%3D&auto=format&fit=crop&q=60&w=1600" alt="Project 1 screenshot">
+  <h3>Learn HTML</h3>
+  <p>
+    <strong>HTML (HyperText Markup Language)</strong> is the foundation of every web page. 
+    It provides the structure and content of a site, letting you define headings, 
+    paragraphs, images, links, lists, forms, and sections. HTML tells the browser 
+    what each piece of content is and how it should be organized, but it doesn’t 
+    control styling or layout — that’s where CSS comes in.
+  </p>
+  <p>
+    In short: <strong>HTML is the skeleton of your website, giving it meaning and structure.</strong>
+  </p>
+</article>
+
+
+    <article class="project">
+      <img src="https://images.unsplash.com/photo-1523437113738-bbd3cc89fb19?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y3NzfGVufDB8fDB8fHwy&auto=format&fit=crop&q=60&w=1600" alt="Project 2 screenshot">
+      <h3>Learn CSS</h3>
+      <p><strong>CSS (Cascading Style Sheets)</strong> is the language used to style and layout web pages. While HTML provides the structure, CSS controls how that structure looks and feels: colors, fonts, spacing, positioning, sizes, and responsive design. CSS allows you to create visually appealing websites, making content readable, organized, and attractive across all devices.</p>
+      <p>In short: <strong>CSS is the skin and clothing of your website — it makes your HTML beautiful.</strong></p>
+    </article>
+
+    <article class="project">
+      <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8amF2YXNjcmlwdHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1600" alt="Project 3 screenshot">
+      <h3>Learn JavaScript</h3>
+      <p><strong>JavaScript (JS)</strong> is a programming language that makes websites interactive and dynamic. While HTML gives structure and CSS controls appearance, JavaScript adds behavior: responding to clicks, validating forms, updating content without reloading the page, creating animations, and more.</p>
+      <p>In short: <strong>JavaScript brings your website to life by making it interactive.</strong></p>
+    </article>
+  </div>
+</section>
+
+
+
+    <section id="contact">
+  <h2>Contact</h2>
+
+  <form class="contact-form">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Your Name">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="Your Email">
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="Your Message"></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
